@@ -1,12 +1,12 @@
 {
   "id": "./",
-  "name": "RepLog Workout Tracker",
+  "name": "RepLog — Training Journal",
   "short_name": "RepLog",
   "start_url": "./",
   "scope": "./",
   "display": "standalone",
-  "background_color": "#0c1019",
-  "theme_color": "#0c1019",
+  "background_color": "#f8f7f3",
+  "theme_color": "#f8f7f3",
   "icons": [
     {
       "src": "icon-192.png",
